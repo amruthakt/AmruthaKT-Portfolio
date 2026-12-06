@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amrutha K.T. — Software Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Amrutha K.T., an aspiring software developer and Electrical and Electronics Engineering student passionate about programming, web development, and machine learning."
+    />
+    <meta property="og:title" content="Amrutha K.T. — Software Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal portfolio of Amrutha K.T., an aspiring software developer and Electrical and Electronics Engineering student passionate about programming, web development, and machine learning."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('amrutha-portfolio-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased selection:bg-violet-500/20 selection:text-violet-700 dark:selection:bg-violet-400/30 dark:selection:text-violet-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

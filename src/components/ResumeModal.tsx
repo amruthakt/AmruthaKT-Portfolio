@@ -84,7 +84,7 @@ export function ResumeModal({ isOpen, onClose, onDownloadResume }: ResumeModalPr
                 AMRUTHA K.T.
               </h4>
               <p className="mt-1 text-sm font-medium text-teal-700">
-                Aspiring Web Developer | B.E. Artificial Intelligence &amp; Machine Learning Student
+                Aspiring Web Developer | Computer Science and Engineering (AI &amp; ML) Student
               </p>
               <p className="mt-1 text-xs text-slate-600">
                 GitHub: github.com/amruthakt
@@ -111,7 +111,7 @@ export function ResumeModal({ isOpen, onClose, onDownloadResume }: ResumeModalPr
                 <div className="mt-2 space-y-2.5 text-xs text-slate-700">
                   <div>
                     <p className="font-semibold text-slate-900">
-                      B.E. – Artificial Intelligence and Machine Learning | REVA University, Bengaluru
+                      B.Tech – Computer Science and Engineering (Artificial Intelligence and Machine Learning) | REVA University, Bengaluru
                     </p>
                     <p className="text-slate-600">
                       2026 Batch · 3rd Semester (Lateral Entry) · Pursuing

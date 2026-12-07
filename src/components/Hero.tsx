@@ -184,7 +184,7 @@ export function Hero({ onDownloadResume, onPlaceholderNotice }: HeroProps) {
             </div>
 
             <p className="mt-5 text-center text-xs font-medium text-slate-600 dark:text-slate-300">
-              Electrical &amp; Electronics Engineering · Software &amp; AI
+              Computer Science and Engineering (AI &amp; ML) · Software Development
             </p>
           </motion.div>
         </div>

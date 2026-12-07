@@ -63,7 +63,7 @@ export const portfolioData = {
     name: 'Amrutha K.T.',
     title: 'Aspiring Software Developer',
     introduction:
-      "Hi, I'm Amrutha K.T. I'm an Electrical and Electronics Engineering student passionate about software development, programming, machine learning and building innovative solutions.",
+      "Hi, I'm Amrutha K.T. I'm a Computer Science and Engineering (AI & ML) student passionate about software development, programming, artificial intelligence, machine learning, and building innovative solutions.",
     profileImage: '/assets/aistudio/Professional_Portrait_of_a_South_Asian_Woman_d24cf7a9.webp',
     profileImageAlt: 'Portrait of Amrutha K.T., Aspiring Software Developer',
   },
@@ -92,7 +92,7 @@ export const portfolioData = {
   about: {
     heading: 'Bridging Engineering Foundations with Intelligent Software',
     paragraphs: [
-      'As an Electrical and Electronics Engineering student, I bring strong analytical thinking and problem-solving discipline into modern software development. Over time, my curiosity about how hardware systems connect with intelligent software led me to focus on programming, full-stack web engineering, and applied machine learning.',
+      'As a Computer Science and Engineering (Artificial Intelligence and Machine Learning) student, I bring strong analytical thinking and problem-solving discipline into modern software development. My academic focus on artificial intelligence, machine learning, and computing fundamentals led me to focus on programming, full-stack web engineering, and applied machine learning.',
       'I enjoy turning real-world engineering and everyday challenges into clean, dependable software products—from building responsive web marketplaces with Django to training predictive models with Scikit-learn and convolutional neural networks with TensorFlow.',
       'I am continuously sharpening my fundamentals in Python, C, and JavaScript while seeking software development internships and entry-level opportunities where I can collaborate with engineering teams and deliver meaningful impact.',
     ],
@@ -117,11 +117,11 @@ export const portfolioData = {
 
   education: [
     {
-      id: 'btech-eee',
-      degree: 'B.Tech in Electrical and Electronics Engineering',
+      id: 'btech-cse-aiml',
+      degree: 'B.Tech in Computer Science and Engineering (Artificial Intelligence and Machine Learning)',
       institution: 'REVA University',
       fieldNote:
-        'Undergraduate engineering program building strong foundations in systems thinking, analytical modeling, and interdisciplinary software-hardware problem solving.',
+        'Undergraduate engineering program building strong foundations in computer science, artificial intelligence, machine learning, and software problem solving.',
       accent: 'violet',
     },
     {
@@ -299,7 +299,7 @@ export const portfolioData = {
     summary:
       'Download a clean, structured copy of my resume covering my engineering education, technical skills across Python, Django, JavaScript, and Machine Learning, and hands-on project experience.',
     highlights: [
-      'B.Tech in Electrical & Electronics Engineering — REVA University',
+      'B.Tech in Computer Science and Engineering (Artificial Intelligence and Machine Learning) — REVA University',
       'Core Stack: Python, C, JavaScript, Django, HTML, CSS',
       'Applied AI/ML: Scikit-learn, TensorFlow, CNN Computer Vision',
       '5 Academic & Applied Projects across AI, Web, and Automation',
